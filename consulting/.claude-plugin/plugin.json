@@ -1,0 +1,7 @@
+{
+  "name": "consulting",
+  "displayName": "Dakota Strategy Consulting",
+  "version": "0.1.0",
+  "description": "Dakota Strategy Consulting engagement tooling: strategy-cascade analysis (corporate / business / functional), client onboarding, and deliverable generation. Scaffold — skills TBD. Works in Claude Code and Claude Cowork.",
+  "author": { "name": "Colin Gload" }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "dakota-consulting",
+  "owner": { "name": "Colin Gload" },
+  "plugins": [
+    {
+      "name": "consulting",
+      "source": "./consulting",
+      "description": "Dakota Strategy Consulting — client engagement tooling for the strategy cascade (corporate / business / functional). Skills TBD. Works in Claude Code and Claude Cowork."
+    }
+  ]
+}
